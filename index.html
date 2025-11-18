@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Heladería artesanal con los mejores sabores. Helados cremosos y deliciosos hechos con ingredientes naturales.">
+    <title>Dulce Nieve - Heladería Artesanal</title>
+    
+    <!-- Tailwind CSS compilado -->
+    <link rel="stylesheet" href="./dist/styles.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="bg-crema-50">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="#inicio" class="flex items-center space-x-2">
+                        <div class="w-12 h-12 bg-gradient-helado rounded-full flex items-center justify-center">
+                            <span class="text-2xl">🍦</span>
+                        </div>
+                        <span class="text-2xl font-display font-bold text-chocolate-700">Dulce Nieve</span>
+                    </a>
+                </div>
+
+                <!-- Enlaces Desktop -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="text-chocolate-600 hover:text-helado-500 font-semibold transition-colors duration-300">Inicio</a>
+                    <a href="#productos" class="text-chocolate-600 hover:text-helado-500 font-semibold transition-colors duration-300">Productos</a>
+                    <a href="#contacto" class="text-chocolate-600 hover:text-helado-500 font-semibold transition-colors duration-300">Contacto</a>
+                    <a href="#contacto" class="btn-primary">Pedir Ahora</a>
+                </div>
+
+                <!-- Botón Menú Móvil -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-chocolate-600 hover:text-helado-500 focus:outline-none focus:text-helado-500" aria-label="Abrir menú">
+                        <svg class="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-crema-200">
+            <div class="px-4 pt-4 pb-6 space-y-3">
+                <a href="#inicio" class="block px-4 py-3 text-chocolate-600 hover:bg-crema-100 hover:text-helado-500 rounded-lg font-semibold transition-colors duration-300">Inicio</a>
+                <a href="#productos" class="block px-4 py-3 text-chocolate-600 hover:bg-crema-100 hover:text-helado-500 rounded-lg font-semibold transition-colors duration-300">Productos</a>
+                <a href="#contacto" class="block px-4 py-3 text-chocolate-600 hover:bg-crema-100 hover:text-helado-500 rounded-lg font-semibold transition-colors duration-300">Contacto</a>
+                <a href="#contacto" class="block btn-primary text-center">Pedir Ahora</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Espaciador para el navbar fijo -->
+    <div class="h-20"></div>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="relative bg-gradient-to-br from-helado-400 via-crema-300 to-fresa-300 py-20 md:py-32 overflow-hidden">
+        
+        <!-- Patrón de fondo decorativo -->
+        <div class="absolute inset-0 bg-hero-pattern"></div>
+        
+        <!-- Elementos decorativos -->
+        <div class="absolute top-10 left-10 w-20 h-20 bg-white rounded-full opacity-20 animate-pulse"></div>
+        <div class="absolute bottom-20 right-20 w-32 h-32 bg-white rounded-full opacity-10 animate-pulse delay-100"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                
+                <!-- Contenido -->
+                <div class="text-center md:text-left space-y-6">
+                    <h1 class="text-5xl md:text-6xl lg:text-7xl font-display font-bold text-white text-shadow leading-tight">
+                        Los Mejores<br>
+                        <span class="text-chocolate-800">Helados Artesanales</span>
+                    </h1>
+                    
+                    <p class="text-xl md:text-2xl text-chocolate-700 font-medium">
+                        Sabores únicos hechos con ingredientes naturales y mucho amor
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-4">
+                        <a href="#productos" class="btn-primary text-center">Ver Productos</a>
+                        <a href="#contacto" class="btn-secondary text-center">Contáctanos</a>
+                    </div>
+                </div>
+
+                <!-- Imagen decorativa -->
+                <div class="flex justify-center md:justify-end">
+                    <div class="relative">
+                        <div class="w-72 h-72 md:w-96 md:h-96 bg-white rounded-full shadow-2xl flex items-center justify-center">
+                            <span class="text-9xl md:text-[12rem]">🍨</span>
+                        </div>
+                        <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-fresa-400 rounded-full opacity-70"></div>
+                        <div class="absolute -top-4 -left-4 w-20 h-20 bg-crema-400 rounded-full opacity-70"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Productos -->
+    <section id="productos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Título de sección -->
+            <div class="text-center mb-16">
+                <h2 class="section-title">Nuestros Sabores</h2>
+                <p class="text-xl text-chocolate-600 mt-4">Descubre nuestra deliciosa variedad de helados artesanales</p>
+                <div class="w-24 h-1 bg-gradient-helado mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <!-- Grid de productos -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Tarjeta 1 -->
+                <article class="card-producto">
+                    <div class="h-64 bg-gradient-to-br from-chocolate-400 to-chocolate-600 flex items-center justify-center">
+                        <span class="text-8xl">🍫</span>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <h3 class="text-2xl font-display font-bold text-chocolate-700">Chocolate Belga</h3>
+                        <p class="text-chocolate-600">
+                            Cremoso helado de chocolate elaborado con cacao belga premium y trozos de chocolate semi-amargo.
+                        </p>
+                        <div class="flex items-center justify-between pt-4">
+                            <span class="text-3xl font-bold text-helado-600">S/ 12.00</span>
+                            <button class="bg-helado-500 text-white px-5 py-2 rounded-lg font-semibold hover:bg-helado-600 transition-colors duration-300">
+                                Agregar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 2 -->
+                <article class="card-producto">
+                    <div class="h-64 bg-gradient-to-br from-fresa-300 to-fresa-500 flex items-center justify-center">
+                        <span class="text-8xl">🍓</span>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <h3 class="text-2xl font-display font-bold text-chocolate-700">Fresa Natural</h3>
+                        <p class="text-chocolate-600">
+                            Refrescante helado de fresas frescas cosechadas localmente, sin colorantes artificiales.
+                        </p>
+                        <div class="flex items-center justify-between pt-4">
+                            <span class="text-3xl font-bold text-helado-600">S/ 10.00</span>
+                            <button class="bg-helado-500 text-white px-5 py-2 rounded-lg font-semibold hover:bg-helado-600 transition-colors duration-300">
+                                Agregar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 3 -->
+                <article class="card-producto">
+                    <div class="h-64 bg-gradient-to-br from-crema-300 to-crema-500 flex items-center justify-center">
+                        <span class="text-8xl">🍦</span>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <h3 class="text-2xl font-display font-bold text-chocolate-700">Vainilla Bourbon</h3>
+                        <p class="text-chocolate-600">
+                            Clásico helado de vainilla con auténticas vainas de Madagascar, suave y aromático.
+                        </p>
+                        <div class="flex items-center justify-between pt-4">
+                            <span class="text-3xl font-bold text-helado-600">S/ 11.00</span>
+                            <button class="bg-helado-500 text-white px-5 py-2 rounded-lg font-semibold hover:bg-helado-600 transition-colors duration-300">
+                                Agregar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="py-20 bg-crema-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Título de sección -->
+            <div class="text-center mb-16">
+                <h2 class="section-title">Contáctanos</h2>
+                <p class="text-xl text-chocolate-600 mt-4">Estamos aquí para atenderte</p>
+                <div class="w-24 h-1 bg-gradient-helado mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                
+                <!-- Formulario -->
+                <div class="lg:col-span-2">
+                    <div class="bg-white rounded-2xl shadow-xl p-8 md:p-10">
+                        <form id="contact-form" class="space-y-6" novalidate>
+                            
+                            <!-- Campo Nombre -->
+                            <div>
+                                <label for="nombre" class="block text-chocolate-700 font-semibold mb-2">
+                                    Nombre Completo <span class="text-fresa-500">*</span>
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="nombre" 
+                                    name="nombre" 
+                                    class="input-field" 
+                                    placeholder="Tu nombre completo"
+                                    required
+                                    minlength="3"
+                                    aria-required="true"
+                                >
+                                <p id="nombre-error" class="text-fresa-500 text-sm mt-1 hidden"></p>
+                            </div>
+
+                            <!-- Campo Email -->
+                            <div>
+                                <label for="email" class="block text-chocolate-700 font-semibold mb-2">
+                                    Correo Electrónico <span class="text-fresa-500">*</span>
+                                </label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    class="input-field" 
+                                    placeholder="tu@email.com"
+                                    required
+                                    aria-required="true"
+                                >
+                                <p id="email-error" class="text-fresa-500 text-sm mt-1 hidden"></p>
+                            </div>
+
+                            <!-- Campo Mensaje -->
+                            <div>
+                                <label for="mensaje" class="block text-chocolate-700 font-semibold mb-2">
+                                    Mensaje <span class="text-fresa-500">*</span>
+                                </label>
+                                <textarea 
+                                    id="mensaje" 
+                                    name="mensaje" 
+                                    rows="5" 
+                                    class="input-field resize-none" 
+                                    placeholder="Escribe tu mensaje aquí..."
+                                    required
+                                    minlength="10"
+                                    aria-required="true"
+                                ></textarea>
+                                <p id="mensaje-error" class="text-fresa-500 text-sm mt-1 hidden"></p>
+                            </div>
+
+                            <!-- Mensaje de éxito -->
+                            <div id="success-message" class="hidden bg-green-100 border-l-4 border-green-500 text-green-700 p-4 rounded-lg">
+                                <p class="font-semibold">¡Mensaje enviado con éxito!</p>
+                                <p class="text-sm">Nos pondremos en contacto contigo pronto.</p>
+                            </div>
+
+                            <!-- Botones -->
+                            <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                                <button 
+                                    type="submit" 
+                                    class="btn-primary text-center flex-1"
+                                >
+                                    Enviar Mensaje
+                                </button>
+                                <button 
+                                    type="reset" 
+                                    class="bg-gray-200 text-chocolate-700 px-6 py-3 rounded-lg font-semibold hover:bg-gray-300 transition-colors duration-300 flex-1"
+                                >
+                                    Limpiar
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Panel de Información de Contacto -->
+                <div class="lg:col-span-1">
+                    <div class="bg-gradient-helado rounded-2xl shadow-xl p-8 text-white h-full">
+                        <h3 class="text-2xl font-display font-bold mb-6">Información de Contacto</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- Dirección -->
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <span class="text-2xl">📍</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">Dirección</h4>
+                                    <p class="text-crema-100">Av. Los Helados 123<br>Arequipa, Perú</p>
+                                </div>
+                            </div>
+
+                            <!-- Teléfono -->
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <span class="text-2xl">📞</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">Teléfono</h4>
+                                    <p class="text-crema-100">+51 954 123 456</p>
+                                </div>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <span class="text-2xl">✉️</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">Email</h4>
+                                    <p class="text-crema-100">contacto@dulcenieve.com</p>
+                                </div>
+                            </div>
+
+                            <!-- Horario -->
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <span class="text-2xl">🕐</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">Horario</h4>
+                                    <p class="text-crema-100">Lun - Dom<br>10:00 AM - 10:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Redes Sociales -->
+                        <div class="mt-8 pt-8 border-t border-white border-opacity-30">
+                            <h4 class="font-semibold text-lg mb-4">Síguenos</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 bg-white bg-opacity-20 rounded-lg flex items-center justify-center hover:bg-opacity-30 transition-all duration-300" aria-label="Facebook">
+                                    <span class="text-xl">f</span>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-white bg-opacity-20 rounded-lg flex items-center justify-center hover:bg-opacity-30 transition-all duration-300" aria-label="Instagram">
+                                    <span class="text-xl">📷</span>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-white bg-opacity-20 rounded-lg flex items-center justify-center hover:bg-opacity-30 transition-all duration-300" aria-label="WhatsApp">
+                                    <span class="text-xl">💬</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-chocolate-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-helado rounded-full flex items-center justify-center">
+                        <span class="text-xl">🍦</span>
+                    </div>
+                    <span class="text-xl font-display font-bold">Dulce Nieve</span>
+                </div>
+                <p class="text-crema-200 text-center md:text-left">
+                    © 2025 Dulce Nieve Heladería. Todos los derechos reservados.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-crema-200 hover:text-white transition-colors duration-300">Privacidad</a>
+                    <a href="#" class="text-crema-200 hover:text-white transition-colors duration-300">Términos</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="./scripts.js"></script>
+</body>
+</html>
